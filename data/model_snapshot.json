@@ -1,0 +1,232 @@
+{
+ "teams": {
+  "Man United": {
+   "a": 0.06371302145002025,
+   "d": -0.155274524597882,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0.5
+  },
+  "Leicester": {
+   "a": -0.16565690012576728,
+   "d": -0.1105490811918153,
+   "home_avg_goals": 0.8,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.2
+  },
+  "Bournemouth": {
+   "a": 0.07532199935871052,
+   "d": 0.10258825695808012,
+   "home_avg_goals": 1.2,
+   "away_avg_goals": 1.8,
+   "home_win_rate": 0.4
+  },
+  "Cardiff": {
+   "a": -0.00944330766569236,
+   "d": -0.005182346842094904,
+   "home_avg_goals": 1,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.2
+  },
+  "Fulham": {
+   "a": -0.14898808498566837,
+   "d": 0.10559915535667079,
+   "home_avg_goals": 0.8,
+   "away_avg_goals": 1.2,
+   "home_win_rate": 0.3
+  },
+  "Crystal Palace": {
+   "a": -0.058272270328721884,
+   "d": -0.24801432089935171,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 1.2,
+   "home_win_rate": 0.2
+  },
+  "Huddersfield": {
+   "a": -0.016721074170094982,
+   "d": -0.013157781258823702,
+   "home_avg_goals": 0.8,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.1
+  },
+  "Chelsea": {
+   "a": 0.21001888942246855,
+   "d": -0.08452038054231364,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 1.4,
+   "home_win_rate": 0.6
+  },
+  "Newcastle": {
+   "a": 0.046473034472968626,
+   "d": 0.06435784383075976,
+   "home_avg_goals": 0.8,
+   "away_avg_goals": 1.6,
+   "home_win_rate": 0.4
+  },
+  "Tottenham": {
+   "a": -0.11238540155395395,
+   "d": 0.12352247798481403,
+   "home_avg_goals": 1.8,
+   "away_avg_goals": 1,
+   "home_win_rate": 0.4
+  },
+  "Watford": {
+   "a": -0.04176920194465181,
+   "d": -0.04795034225247648,
+   "home_avg_goals": 0.6,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0
+  },
+  "Brighton": {
+   "a": 0.11432156401454072,
+   "d": 0.3181633433224462,
+   "home_avg_goals": 2.4,
+   "away_avg_goals": 0.2,
+   "home_win_rate": 0.7
+  },
+  "Wolves": {
+   "a": -0.24612361117178916,
+   "d": -0.09097771594492846,
+   "home_avg_goals": 1.2,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0.3
+  },
+  "Everton": {
+   "a": -0.07651384553754946,
+   "d": 0.035419073217878586,
+   "home_avg_goals": 1.4,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0.3
+  },
+  "Liverpool": {
+   "a": 0.09387073474758366,
+   "d": 0.1692976650161184,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 1.4,
+   "home_win_rate": 0.3
+  },
+  "West Ham": {
+   "a": -0.02126378526324778,
+   "d": -0.010582873109221633,
+   "home_avg_goals": 2,
+   "away_avg_goals": 0.4,
+   "home_win_rate": 0.4
+  },
+  "Arsenal": {
+   "a": 0.228003987934078,
+   "d": 0.4307396412073442,
+   "home_avg_goals": 2.2,
+   "away_avg_goals": 1.2,
+   "home_win_rate": 0.9
+  },
+  "Man City": {
+   "a": 0.3131875915627029,
+   "d": 0.19072574476330525,
+   "home_avg_goals": 1.8,
+   "away_avg_goals": 1.6,
+   "home_win_rate": 0.6
+  },
+  "Southampton": {
+   "a": -0.19314957336390842,
+   "d": -0.16521381731265197,
+   "home_avg_goals": 0.6,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0
+  },
+  "Burnley": {
+   "a": -0.1547680566963057,
+   "d": -0.18726921170041672,
+   "home_avg_goals": 0.6,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0
+  },
+  "Norwich": {
+   "a": -0.06389111365464295,
+   "d": -0.06296527620374356,
+   "home_avg_goals": 0.6,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0.2
+  },
+  "Sheffield United": {
+   "a": -0.09367257447005928,
+   "d": -0.17294535238717607,
+   "home_avg_goals": 1.4,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0
+  },
+  "Aston Villa": {
+   "a": 0.24162567189875903,
+   "d": 0.003199327532982103,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 3.2,
+   "home_win_rate": 0.3
+  },
+  "Leeds": {
+   "a": -0.03292896826974981,
+   "d": 0.2557313910664301,
+   "home_avg_goals": 1.4,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.7
+  },
+  "West Brom": {
+   "a": -0.010591209771198222,
+   "d": -0.02407310505666443,
+   "home_avg_goals": 1.2,
+   "away_avg_goals": 1.8,
+   "home_win_rate": 0.2
+  },
+  "Brentford": {
+   "a": 0.2100393458744417,
+   "d": 0.24399497414899587,
+   "home_avg_goals": 1.8,
+   "away_avg_goals": 1.8,
+   "home_win_rate": 0.5
+  },
+  "Nott'm Forest": {
+   "a": -0.04801755922419556,
+   "d": 0.11139368596778407,
+   "home_avg_goals": 1.2,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.3
+  },
+  "Luton": {
+   "a": -0.00012053204614172048,
+   "d": -0.1277247771460128,
+   "home_avg_goals": 1.4,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.2
+  },
+  "Ipswich": {
+   "a": -0.12586037423008586,
+   "d": -0.2536551144540424,
+   "home_avg_goals": 1.2,
+   "away_avg_goals": 1,
+   "home_win_rate": 0.2
+  },
+  "Sunderland": {
+   "a": -0.20040536236677922,
+   "d": 0.039041739489099156,
+   "home_avg_goals": 0.6,
+   "away_avg_goals": 0.6,
+   "home_win_rate": 0.3
+  },
+  "Coventry": {
+   "a": -0.08169733622626785,
+   "d": -0.22411587429666363,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 0.8,
+   "home_win_rate": 0.5
+  },
+  "Hull": {
+   "a": 0.03016177430412655,
+   "d": 0.14695840431587187,
+   "home_avg_goals": 1.6,
+   "away_avg_goals": 1.2,
+   "home_win_rate": 0.375
+  }
+ },
+ "base": 0.2506146687917126,
+ "home": 0.22211221595719083,
+ "date": "2026-12-14",
+ "count": 3190
+}
